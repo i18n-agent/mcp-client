@@ -4,6 +4,7 @@ Professional translation service client for Claude, Cursor, VS Code, Antigravity
 
 [![npm version](https://badge.fury.io/js/%40i18n-agent%2Fmcp-client.svg)](https://www.npmjs.com/package/@i18n-agent/mcp-client)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![i18n Agent MCP server: works with Kipwise](https://kipwise.com/mcp/badge.svg)](https://kipwise.com/mcp/i18n-agent)
 
 ## ✨ Features
 
@@ -13,7 +14,7 @@ Professional translation service client for Claude, Cursor, VS Code, Antigravity
 - **🔄 Timeout Improvements**: Extended timeouts (5-10 min) for large translations
 - **📊 Progress Tracking**: Real-time job status and completion monitoring
 - **💰 Credit Tracking**: Real-time credit balance and word count estimates
-- **🌐 48 Languages**: Comprehensive language support with regional variants
+- **🌐 45+ Languages**: Comprehensive language support with regional variants
 - **🔧 Easy Setup**: One-command installation for major AI IDEs
 
 ## 🚀 Quick Installation
@@ -107,7 +108,11 @@ Analyze "Hello world! This is a test." for translation to Spanish
 
 **Note:** The installer automatically detects your platform and uses the correct config paths.
 
-## 🌐 Language Support (48 Languages)
+**Slack:** use i18n Agent in a Slack thread with [Kipwise Agent](https://kipwise.com/mcp/i18n-agent): ask it to connect i18n Agent and give it your API key.
+
+## 🌐 Language Support
+
+The live list comes from the `list_supported_languages` tool.
 - **bg**: Bulgarian
 - **ca**: Catalan
 - **cs**: Czech
